@@ -1,0 +1,18 @@
+{
+  "num_rgb_frames": 601,
+  "num_gt_samples": 101,
+  "detection_precision": 1.0,
+  "detection_recall": 0.9384,
+  "detection_f1": 0.9682,
+  "mean_3d_euclidean_error_m": 0.4372,
+  "median_3d_euclidean_error_m": 0.3876,
+  "rmse_3d_m": 0.4866,
+  "mae_x_m": 0.0697,
+  "mae_y_m": 0.1919,
+  "mae_z_m": 0.3442,
+  "smoothness_rms_accel_mps2": 70.48,
+  "smoothness_rms_jerk_mps3": 1841.0809,
+  "mean_inference_latency_ms": 0.134,
+  "p95_inference_latency_ms": 0.186,
+  "throughput_fps": 7471.99
+}

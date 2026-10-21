@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ROS bag files & raw dataset sequences
+*.bag
+data/raw/
+data/mmaud_*/
+
+# Pretrained & fine-tuned PyTorch / YOLO model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Explicitly track evaluation outputs for supervisor meetings
+!results/
+!results/*.png
+!results/*.json
+!results/*.csv
